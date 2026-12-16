@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMS applicant tracking wireframe</title>
+<meta name="claude:search" content="A clickable grayscale wireframe of a simple applicant tracking system for a skilled labor company. Tabs at the top jump between four screens: an applicant dashboard, an applicant profile with notes, a job openings manager and a public careers application form. Low fidelity, black, white and gray, like a UX prototype or click-through mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#E9E9E9;color:#1F1F1F;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:#1F1F1F}a:hover{color:#000}
+:focus-visible{outline:2px solid #1F1F1F;outline-offset:2px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #CFCFCF;border-radius:8px}
+.t th,.t td{text-align:left;padding:14px 16px;border-bottom:1px solid #E2E2E2;font-size:14px}
+.t thead th{background:#F2F2F2;font-size:12px;font-weight:600;color:#4A4A4A}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wf{position:sticky;top:0;z-index:5;background:#1F1F1F;color:#fff;padding:12px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.wf b{font-size:15px}
+.wf nav{display:flex;flex-wrap:wrap;gap:8px}
+.wf nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;border:1px solid #5C5C5C}
+.wf nav a.on{background:#fff;color:#1F1F1F;border-color:#fff}
+.info{max-width:1280px;margin:16px auto 0;padding:0 24px;font-size:14px;color:#3A3A3A;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.frame{max-width:1280px;margin:12px auto 40px;padding:0 24px}
+@media(max-width:700px){.wf{position:static}.frame [style*="repeat(2, minmax(0, 1fr))"],.frame [style*="repeat(3, minmax(0, 1fr))"]{grid-template-columns:minmax(0,1fr)!important}.frame main{padding-left:16px!important;padding-right:16px!important}}
+.frame>section{background:#fff;border:1px solid #BDBDBD;border-radius:10px;overflow:hidden}
+</style>
+<div class="wf"><b>DMS Simple Applicant Tracking, Wireframe</b><nav aria-label="Wireframe screens"><a href="#dashboard" data-tab="dashboard">1. Applicant Dashboard</a><a href="#profile" data-tab="profile">2. Applicant Profile</a><a href="#jobs" data-tab="jobs">3. Job Openings</a><a href="#apply" data-tab="apply">4. Careers Application (public)</a></nav></div>
+<div class="info"><span id="desc">Your hiring team's home screen. Every application from the careers page lands here, sorted by stage.</span><span>Sample data, grayscale wireframe</span></div>
+<div class="frame">
+<section id="v-dashboard"><div style="font-family: Inter, system-ui, sans-serif; color: #1F1F1F; background: #FFFFFF">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 40px; border-bottom: 1px solid #CFCFCF; background: #F7F7F7">
+    <div style="display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+      <div style="width: 96px; height: 36px; border: 1.5px dashed #8A8A8A; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #4A4A4A">DMS LOGO</div>
+      <nav style="display: flex; gap: 8px">
+        <a href="#dashboard" style="padding: 10px 14px; border-radius: 6px; background: #1F1F1F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Applicants</a>
+        <a href="#jobs" style="padding: 10px 14px; border-radius: 6px; color: #1F1F1F; text-decoration: none; font-size: 14px; font-weight: 500">Job Openings</a>
+      </nav>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: #4A4A4A">
+      <span>Hiring Team</span>
+      <div style="width: 32px; height: 32px; border-radius: 50%; background: #CFCFCF"></div>
+      <a href="#" style="font-size: 14px">Sign out</a>
+    </div>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 32px 40px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div>
+        <h1 style="margin: 0; font-size: 28px; font-weight: 700">Applicants</h1>
+        <p style="margin: 6px 0 0; font-size: 14px; color: #5C5C5C">Every application from your careers page lands here.</p>
+      </div>
+      <button style="min-height: 44px; padding: 0 18px; border: 1.5px solid #1F1F1F; background: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif; color: #1F1F1F">Export to Spreadsheet</button>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px">
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px; background: #F7F7F7"><div style="font-size: 24px; font-weight: 700">8</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">New</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">5</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Reviewing</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">3</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Interview Scheduled</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">4</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Interviewed</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">2</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Hired</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">6</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Not a Fit</div></div>
+      <div style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 14px"><div style="font-size: 24px; font-weight: 700">9</div><div style="font-size: 12px; color: #4A4A4A; margin-top: 4px">Keep on File</div></div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+      <label style="flex: 1 1 280px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid #CFCFCF; border-radius: 6px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C5C5C" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <input id="search" type="text" placeholder="Search by name, email or phone" aria-label="Search applicants" style="border: none; outline: none; font: 14px Inter, sans-serif; flex: 1">
+      </label>
+      <select id="f21" aria-label="Role" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>All roles</option></select>
+      <select id="f22" aria-label="Status" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>All statuses</option></select>
+      <select id="f23" aria-label="Location" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>All locations</option></select>
+      <select id="f24" aria-label="Date applied" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>Any date</option></select>
+    </div>
+
+    <div style="overflow-x: auto">
+      <table class="t" id="apps">
+        <thead><tr>
+          <th scope="col" style="width: 24%">Name</th>
+          <th scope="col" style="width: 22%">Role</th>
+          <th scope="col" style="width: 16%">Location</th>
+          <th scope="col" style="width: 12%">Applied</th>
+          <th scope="col" style="width: 16%">Status</th>
+          <th scope="col" style="width: 10%">Resume</th>
+        </tr></thead>
+        <tbody>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Marcus Reed</a></th><td>Equipment Installer</td><td>Abilene, TX</td><td>Dec 15</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">New</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Daniel Ortiz</a></th><td>Electrician</td><td>Dallas, TX</td><td>Dec 14</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">New</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Tyler Brooks</a></th><td>Wire Puller</td><td>Abilene, TX</td><td>Dec 12</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #E2E2E2; color: #1F1F1F; font-size: 12px; font-weight: 600">Reviewing</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Luis Hernandez</a></th><td>Mechanical Technician</td><td>Midland, TX</td><td>Dec 11</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; border: 1.5px solid #1F1F1F; color: #1F1F1F; font-size: 12px; font-weight: 600">Interview Scheduled</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Chris Walker</a></th><td>Field Supervisor</td><td>Houston, TX</td><td>Dec 9</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; border: 1.5px solid #1F1F1F; color: #1F1F1F; font-size: 12px; font-weight: 600">Interviewed</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Andre Thomas</a></th><td>Equipment Installer</td><td>Abilene, TX</td><td>Dec 8</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #4A4A4A; color: #FFFFFF; font-size: 12px; font-weight: 600">Hired</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Kevin Nguyen</a></th><td>Poultry Operations Tech</td><td>Center, TX</td><td>Dec 5</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: #F2F2F2; color: #5C5C5C; font-size: 12px; font-weight: 600">Not a Fit</span></td><td><a href="#">View</a></td></tr>
+          <tr><th scope="row" style="font-weight: 600"><a href="#profile">Ryan Mitchell</a></th><td>Electrician</td><td>Houston, TX</td><td>Dec 3</td><td><span style="display: inline-block; padding: 4px 10px; border-radius: 999px; border: 1.5px dashed #5C5C5C; color: #4A4A4A; font-size: 12px; font-weight: 600">Keep on File</span></td><td><a href="#">View</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #5C5C5C">
+      <span id="count">Showing 8 of 37 applicants</span>
+      <div style="display: flex; gap: 8px">
+        <button style="min-height: 44px; min-width: 44px; padding: 0 14px; border: 1px solid #CFCFCF; background: #FFFFFF; border-radius: 6px; font: 14px Inter, sans-serif">Previous</button>
+        <button style="min-height: 44px; min-width: 44px; padding: 0 14px; border: 1px solid #CFCFCF; background: #FFFFFF; border-radius: 6px; font: 14px Inter, sans-serif">Next</button>
+      </div>
+    </div>
+  </main>
+</div></section>
+<section id="v-profile" hidden><div style="font-family: Inter, system-ui, sans-serif; color: #1F1F1F; background: #FFFFFF">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 40px; border-bottom: 1px solid #CFCFCF; background: #F7F7F7">
+    <div style="display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+      <div style="width: 96px; height: 36px; border: 1.5px dashed #8A8A8A; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #4A4A4A">DMS LOGO</div>
+      <nav style="display: flex; gap: 8px">
+        <a href="#dashboard" style="padding: 10px 14px; border-radius: 6px; background: #1F1F1F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Applicants</a>
+        <a href="#jobs" style="padding: 10px 14px; border-radius: 6px; color: #1F1F1F; text-decoration: none; font-size: 14px; font-weight: 500">Job Openings</a>
+      </nav>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: #4A4A4A">
+      <span>Hiring Team</span>
+      <div style="width: 32px; height: 32px; border-radius: 50%; background: #CFCFCF"></div>
+      <a href="#" style="font-size: 14px">Sign out</a>
+    </div>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 24px 40px 40px; display: flex; flex-direction: column; gap: 24px">
+    <a href="#dashboard" style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: #4A4A4A; min-height: 44px">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A4A4A" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      All applicants
+    </a>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid #E2E2E2">
+      <div style="display: flex; align-items: center; gap: 16px">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: #E2E2E2; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; color: #4A4A4A">MR</div>
+        <div>
+          <h1 style="margin: 0; font-size: 28px; font-weight: 700">Marcus Reed</h1>
+          <p style="margin: 4px 0 0; font-size: 14px; color: #5C5C5C">Applied for Equipment Installer, Data Centers · Abilene, TX · December 15, 2026</p>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Status
+          <select id="status" style="min-height: 44px; min-width: 200px; padding: 0 12px; border: 1.5px solid #1F1F1F; border-radius: 6px; font: 600 14px Inter, sans-serif; background: #FFFFFF">
+            <option>New</option><option>Reviewing</option><option>Interview Scheduled</option><option>Interviewed</option><option>Hired</option><option>Not a Fit</option><option>Keep on File</option>
+          </select>
+        </label>
+        <button style="min-height: 44px; padding: 0 18px; border: none; background: #1F1F1F; color: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif">Download Resume</button>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <section style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 20px">
+          <h2 style="margin: 0 0 16px; font-size: 16px; font-weight: 700">Applicant Details</h2>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; font-size: 14px">
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Phone</div>(325) 555-0142</div>
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Email</div>marcus.reed@email.com</div>
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Location</div>Abilene, TX</div>
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Trade</div>Mechanical / Equipment Install</div>
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Years of Experience</div>6 years</div>
+            <div><div style="font-size: 12px; color: #5C5C5C; margin-bottom: 4px">Willing to Travel</div>Yes</div>
+          </div>
+          <div style="margin-top: 16px">
+            <div style="font-size: 12px; color: #5C5C5C; margin-bottom: 8px">Certifications</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #8A8A8A; font-size: 12px; font-weight: 600">PEC</span>
+              <span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #8A8A8A; font-size: 12px; font-weight: 600">H2S</span>
+              <span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #8A8A8A; font-size: 12px; font-weight: 600">OSHA 10</span>
+              <span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #8A8A8A; font-size: 12px; font-weight: 600">First Aid / CPR</span>
+            </div>
+          </div>
+        </section>
+
+        <section style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 20px">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px">
+            <h2 style="margin: 0; font-size: 16px; font-weight: 700">Resume</h2>
+            <span style="font-size: 12px; color: #5C5C5C">Marcus_Reed_Resume.pdf</span>
+          </div>
+          <div style="background: #F2F2F2; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+            <div style="height: 14px; width: 40%; background: #CFCFCF; border-radius: 3px"></div>
+            <div style="height: 10px; width: 90%; background: #DCDCDC; border-radius: 3px"></div>
+            <div style="height: 10px; width: 85%; background: #DCDCDC; border-radius: 3px"></div>
+            <div style="height: 10px; width: 70%; background: #DCDCDC; border-radius: 3px"></div>
+            <div style="height: 14px; width: 30%; background: #CFCFCF; border-radius: 3px; margin-top: 8px"></div>
+            <div style="height: 10px; width: 88%; background: #DCDCDC; border-radius: 3px"></div>
+            <div style="height: 10px; width: 80%; background: #DCDCDC; border-radius: 3px"></div>
+            <div style="height: 10px; width: 60%; background: #DCDCDC; border-radius: 3px"></div>
+          </div>
+        </section>
+      </div>
+
+      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <section style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 20px">
+          <h2 style="margin: 0 0 16px; font-size: 16px; font-weight: 700">Notes</h2>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Add a note
+            <textarea id="noteText" rows="3" placeholder="Phone screen, interview notes, next steps..." style="padding: 10px 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; resize: vertical"></textarea>
+          </label>
+          <button id="addNote" type="button" style="margin-top: 10px; min-height: 44px; padding: 0 18px; border: 1.5px solid #1F1F1F; background: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif">Add Note</button>
+          <div id="notes" style="display: flex; flex-direction: column; gap: 16px; margin-top: 20px">
+            <div style="border-top: 1px solid #E2E2E2; padding-top: 14px">
+              <div style="font-size: 12px; color: #5C5C5C">Brent · Dec 16, 2026</div>
+              <p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5">Good phone screen. Has generator install experience. Available to start January.</p>
+            </div>
+            <div style="border-top: 1px solid #E2E2E2; padding-top: 14px">
+              <div style="font-size: 12px; color: #5C5C5C">John · Dec 15, 2026</div>
+              <p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5">Strong fit for the Abilene data center crew. Call to schedule.</p>
+            </div>
+          </div>
+        </section>
+
+        <section style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 20px">
+          <h2 style="margin: 0 0 16px; font-size: 16px; font-weight: 700">Status History</h2>
+          <div id="history" style="display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+            <div style="display: flex; justify-content: space-between; gap: 12px"><span>Moved to Reviewing</span><span style="color: #5C5C5C">Dec 16</span></div>
+            <div style="display: flex; justify-content: space-between; gap: 12px"><span>Application received</span><span style="color: #5C5C5C">Dec 15</span></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div></section>
+<section id="v-jobs" hidden><div style="font-family: Inter, system-ui, sans-serif; color: #1F1F1F; background: #FFFFFF">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 40px; border-bottom: 1px solid #CFCFCF; background: #F7F7F7">
+    <div style="display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+      <div style="width: 96px; height: 36px; border: 1.5px dashed #8A8A8A; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #4A4A4A">DMS LOGO</div>
+      <nav style="display: flex; gap: 8px">
+        <a href="#dashboard" style="padding: 10px 14px; border-radius: 6px; color: #1F1F1F; text-decoration: none; font-size: 14px; font-weight: 500">Applicants</a>
+        <a href="#jobs" style="padding: 10px 14px; border-radius: 6px; background: #1F1F1F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Job Openings</a>
+      </nav>
+    </div>
+    <div style="display: flex; align-items: center; gap: 12px; font-size: 14px; color: #4A4A4A">
+      <span>Hiring Team</span>
+      <div style="width: 32px; height: 32px; border-radius: 50%; background: #CFCFCF"></div>
+      <a href="#" style="font-size: 14px">Sign out</a>
+    </div>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 32px 40px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div>
+        <h1 style="margin: 0; font-size: 28px; font-weight: 700">Job Openings</h1>
+        <p style="margin: 6px 0 0; font-size: 14px; color: #5C5C5C">Open roles show on your careers page automatically. Close a role to take it down.</p>
+      </div>
+      <button style="min-height: 44px; padding: 0 18px; border: none; background: #1F1F1F; color: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif">Add Opening</button>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <div style="flex: 999 1 560px; min-width: 0; overflow-x: auto">
+        <table class="t">
+          <thead><tr>
+            <th scope="col" style="width: 34%">Role</th>
+            <th scope="col" style="width: 20%">Location</th>
+            <th scope="col" style="width: 14%">Status</th>
+            <th scope="col" style="width: 14%">Applicants</th>
+            <th scope="col" style="width: 18%">Actions</th>
+          </tr></thead>
+          <tbody>
+            <tr><th scope="row" style="font-weight: 600">Equipment Installer, Data Centers</th><td>Abilene, TX</td><td><span style="padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">Open</span></td><td>14</td><td><a href="#">Edit</a> · <a href="#">Close</a></td></tr>
+            <tr><th scope="row" style="font-weight: 600">Electrician</th><td>Dallas, TX</td><td><span style="padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">Open</span></td><td>9</td><td><a href="#">Edit</a> · <a href="#">Close</a></td></tr>
+            <tr><th scope="row" style="font-weight: 600">Wire Puller</th><td>Abilene, TX</td><td><span style="padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">Open</span></td><td>6</td><td><a href="#">Edit</a> · <a href="#">Close</a></td></tr>
+            <tr><th scope="row" style="font-weight: 600">Mechanical Technician</th><td>Midland, TX</td><td><span style="padding: 4px 10px; border-radius: 999px; background: #1F1F1F; color: #FFFFFF; font-size: 12px; font-weight: 600">Open</span></td><td>5</td><td><a href="#">Edit</a> · <a href="#">Close</a></td></tr>
+            <tr><th scope="row" style="font-weight: 600">Field Supervisor</th><td>Houston, TX</td><td><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid #8A8A8A; color: #4A4A4A; font-size: 12px; font-weight: 600">Closed</span></td><td>3</td><td><a href="#">Edit</a> · <a href="#">Reopen</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section style="flex: 1 1 340px; min-width: 0; border: 1px solid #CFCFCF; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 700">Add or Edit Opening</h2>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Role title
+          <input id="f17" type="text" value="Equipment Installer, Data Centers" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; box-sizing: border-box">
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Location
+          <input id="f18" type="text" value="Abilene, TX" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; box-sizing: border-box">
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Industry
+          <select id="f19" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>Data Centers</option><option>Oil and Gas</option><option>Fulfillment and Industrial</option><option>Poultry Operations</option></select>
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4A4A4A">Description and requirements
+          <textarea id="f20" rows="5" style="padding: 10px 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; resize: vertical">Install and test generator and power equipment on data center projects. 3+ years experience. PEC and OSHA 10 preferred.</textarea>
+        </label>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <button style="min-height: 44px; padding: 0 18px; border: none; background: #1F1F1F; color: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif">Save</button>
+          <button style="min-height: 44px; padding: 0 18px; border: 1.5px solid #1F1F1F; background: #FFFFFF; border-radius: 6px; font: 600 14px Inter, sans-serif">Cancel</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</div></section>
+<section id="v-apply" hidden><div style="font-family: Inter, system-ui, sans-serif; color: #1F1F1F; background: #FFFFFF">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 40px; border-bottom: 1px solid #CFCFCF">
+    <div style="width: 96px; height: 36px; border: 1.5px dashed #8A8A8A; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; color: #4A4A4A">DMS LOGO</div>
+    <nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px">
+      <a href="#" style="text-decoration: none">Industries</a>
+      <a href="#" style="text-decoration: none">Services</a>
+      <a href="#" style="text-decoration: none">About</a>
+      <a href="#" style="text-decoration: none; font-weight: 700">Careers</a>
+      <a href="#" style="text-decoration: none">Contact</a>
+    </nav>
+  </header>
+
+  <main style="max-width: 760px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-direction: column; gap: 28px">
+    <div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C5C; text-transform: uppercase; letter-spacing: .06em">Careers at DMS</div>
+      <h1 style="margin: 8px 0 0; font-size: 32px; font-weight: 700">Equipment Installer, Data Centers</h1>
+      <p style="margin: 8px 0 0; font-size: 15px; color: #4A4A4A">Abilene, TX · Full time · Travel required</p>
+      <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 8px">
+        <div style="height: 10px; width: 100%; background: #E2E2E2; border-radius: 3px"></div>
+        <div style="height: 10px; width: 94%; background: #E2E2E2; border-radius: 3px"></div>
+        <div style="height: 10px; width: 70%; background: #E2E2E2; border-radius: 3px"></div>
+      </div>
+      <p style="margin: 8px 0 0; font-size: 12px; color: #5C5C5C">Role description and requirements, pulled from Job Openings</p>
+    </div>
+
+    <form id="applyForm" style="border: 1px solid #CFCFCF; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+      <h2 style="margin: 0; font-size: 20px; font-weight: 700">Apply for this role</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">First name<input id="f1" type="text" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Last name<input id="f2" type="text" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Email<input id="f3" type="email" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Phone<input id="f4" type="tel" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">City and state<input id="f5" type="text" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Years of experience<select id="f6" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>Select</option></select></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Trade<select id="f7" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>Select</option></select></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Willing to travel?<select id="f8" style="min-height: 44px; padding: 0 12px; border: 1px solid #CFCFCF; border-radius: 6px; font: 14px Inter, sans-serif; background: #FFFFFF"><option>Select</option></select></label>
+      </div>
+
+      <fieldset style="border: none; margin: 0; padding: 0">
+        <legend style="font-size: 13px; font-weight: 600; margin-bottom: 10px">Certifications you hold</legend>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; font-size: 14px">
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f9" type="checkbox" style="width: 18px; height: 18px">PEC</label>
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f10" type="checkbox" style="width: 18px; height: 18px">H2S</label>
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f11" type="checkbox" style="width: 18px; height: 18px">Fit Test</label>
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f12" type="checkbox" style="width: 18px; height: 18px">First Aid / CPR</label>
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f13" type="checkbox" style="width: 18px; height: 18px">OSHA 10</label>
+          <label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input id="f14" type="checkbox" style="width: 18px; height: 18px">OSHA 30</label>
+        </div>
+      </fieldset>
+
+      <div>
+        <div style="font-size: 13px; font-weight: 600; margin-bottom: 8px">Resume</div>
+        <label style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 28px; border: 1.5px dashed #8A8A8A; border-radius: 8px; background: #F7F7F7; text-align: center; cursor: pointer">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4A4A4A" stroke-width="2" aria-hidden="true"><path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 20h16"></path></svg>
+          <span style="font-size: 14px; font-weight: 600">Upload your resume</span>
+          <span style="font-size: 12px; color: #5C5C5C">PDF or Word, up to 10 MB</span>
+          <input id="f15" type="file" style="position: absolute; width: 1px; height: 1px; opacity: 0">
+        </label>
+      </div>
+
+      <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: #4A4A4A; line-height: 1.5"><input id="f16" type="checkbox" style="width: 18px; height: 18px; margin-top: 2px">I confirm the information I provided is accurate and agree to be contacted about this and future openings.</label>
+
+      <button type="submit" style="align-self: flex-start; min-height: 48px; padding: 0 28px; border: none; background: #1F1F1F; color: #FFFFFF; border-radius: 6px; font: 600 15px Inter, sans-serif">Submit Application</button>
+      <p id="applyMsg" style="margin: 0; font-size: 12px; color: #5C5C5C">After you submit, you'll receive a confirmation email and our team is notified right away.</p>
+    </form>
+  </main>
+</div></section>
+</div>
+<script>
+{
+const D={'dashboard': "Your hiring team's home screen. Every application from the careers page lands here, sorted by stage.", 'profile': "One applicant's details, resume, status and team notes. Try changing the status or adding a note.", 'jobs': 'Add, edit and close openings. Open roles appear on the careers page automatically.', 'apply': 'What job seekers see on the DMS website. Submitting sends the application to the dashboard.'};
+const ids=["dashboard","profile","jobs","apply"];
+function show(){
+  const h=location.hash.slice(1);const k=ids.includes(h)?h:"dashboard";
+  ids.forEach(i=>document.getElementById("v-"+i).hidden=i!==k);
+  document.querySelectorAll(".wf nav a").forEach(a=>{const on=a.dataset.tab===k;a.classList.toggle("on",on);a.setAttribute("aria-current",on?"page":"false")});
+  document.getElementById("desc").textContent=D[k];
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+const s=document.getElementById("search"),rows=[...document.querySelectorAll("#apps tbody tr")];
+s.addEventListener("input",()=>{const q=s.value.toLowerCase();let n=0;rows.forEach(r=>{const m=r.textContent.toLowerCase().includes(q);r.hidden=!m;if(m)n++});document.getElementById("count").textContent="Showing "+n+" of 37 applicants"});
+const esc=t=>t.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=new Date().toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+document.getElementById("addNote").addEventListener("click",()=>{const t=document.getElementById("noteText");if(!t.value.trim())return;
+  document.getElementById("notes").insertAdjacentHTML("afterbegin",'<div style="border-top: 1px solid #E2E2E2; padding-top: 14px"><div style="font-size: 12px; color: #5C5C5C">You · '+today+'</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5">'+esc(t.value.trim())+'</p></div>');t.value=""});
+document.getElementById("status").addEventListener("change",e=>{document.getElementById("history").insertAdjacentHTML("afterbegin",'<div style="display: flex; justify-content: space-between; gap: 12px"><span>Moved to '+esc(e.target.value)+'</span><span style="color: #5C5C5C">'+today.replace(/, \d+$/,"")+'</span></div>')});
+document.getElementById("applyForm").addEventListener("submit",e=>{e.preventDefault();const m=document.getElementById("applyMsg");m.textContent="Wireframe only: in the real system the application would now appear on the Applicant Dashboard and a confirmation email would go out.";m.style.color="#1F1F1F";m.style.fontWeight="600"});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
